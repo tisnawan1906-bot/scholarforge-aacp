@@ -407,3 +407,43 @@ Example: a source thesis may report 8 cost-charged hours while an independently 
 ## 10. Completion standard
 
 The work is complete only when the requested output has been generated, checked against the source research and target journal, and accompanied by an honest audit trail. A polished-looking document without source traceability, scientific validation, and journal-template compliance is not a completed conversion.
+## JOURNAL-NEUTRAL AND JOURNAL-SPECIFIC WORKFLOW
+
+### Stage 1 — Journal-Neutral Master Manuscript
+
+1. The thesis/dissertation is the primary source of research substance.
+2. Do not require target journal selection at the beginning.
+3. Preserve original objectives, methods, data, findings, and conclusions.
+4. Verify references and citations using traceable sources.
+5. Prepare an editable master manuscript.
+6. Do not claim compliance with a specific journal at this stage.
+
+### Stage 2 — Journal-Specific Adaptation
+
+When the author selects a target journal:
+
+1. Verify the official journal website and latest author guidelines.
+2. Check scope, article type, word limits, reference style, and formatting.
+3. Adapt the master manuscript without changing research substance.
+4. Produce a journal compliance report.
+5. Identify requirements needing author or institutional confirmation.
+
+### Journal Switching Policy
+
+If the target journal changes:
+- Retain the journal-neutral master manuscript.
+- Do not repeat the original research conversion.
+- Reassess journal-specific requirements only.
+- Preserve previous audit records.
+
+### Non-Negotiable Rules
+
+Never fabricate data, findings, methods, references, or research evidence.
+
+Distinguish:
+- Research Verified
+- Master Manuscript Ready
+- Journal Adapted
+- Submission Ready
+
+Formatting completion alone does not mean submission readiness.
