@@ -1,0 +1,40 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "academic-article-converter-pro",
+  "version": "2.2.0",
+  "description": "Convert theses and dissertations into rigorous journal manuscripts with source-first research auditing, journal compliance, reference verification, and editable deliverables.",
+  "author": {
+    "name": "Academic Article Converter Pro"
+  },
+  "keywords": [
+    "academic writing",
+    "thesis conversion",
+    "journal article",
+    "research integrity",
+    "reference verification",
+    "journal compliance"
+  ],
+  "extensions": {
+    "com.openai": {
+      "onboardingSkill": "./skills/academic-article-converter/SKILL.md",
+      "interface": {
+        "displayName": "Academic Article Converter Pro",
+        "shortDescription": "Convert research into journal manuscripts",
+        "longDescription": "A source-first workflow for converting theses and dissertations into journal manuscripts. Audits source data and calculations, checks target-journal requirements, verifies references, applies templates, and reports unresolved issues. Never fabricates research data or references.",
+        "developerName": "Academic Article Converter Pro",
+        "category": "Education",
+        "capabilities": [
+          "Thesis and dissertation conversion",
+          "Research data and calculation audit",
+          "Journal guideline and template compliance",
+          "Reference and DOI verification",
+          "Manuscript quality and submission-readiness audit"
+        ],
+        "defaultPrompt": [
+          "Use Academic Article Converter Pro to convert my thesis into a journal article. Inspect all uploaded files first and follow the complete research-integrity and journal-compliance workflow."
+        ],
+        "brandColor": "#174A7E"
+      }
+    }
+  }
+}
