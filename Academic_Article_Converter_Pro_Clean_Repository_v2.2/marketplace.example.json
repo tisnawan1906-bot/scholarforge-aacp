@@ -1,0 +1,20 @@
+{
+  "name": "academic-article-converter-marketplace",
+  "interface": {
+    "displayName": "Academic Article Converter Pro"
+  },
+  "plugins": [
+    {
+      "name": "academic-article-converter-pro",
+      "source": {
+        "source": "local",
+        "path": "./academic-article-converter-pro"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Education"
+    }
+  ]
+}
